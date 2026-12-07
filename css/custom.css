@@ -1,0 +1,29 @@
+/* ==========================================================
+   自定义样式：在 _config.fluid.yml 里通过 custom_css 引入
+   路径 source/css/custom.css  ->  /css/custom.css
+   ========================================================== */
+
+/* 1. 头图文字加投影，保证在浅色/复杂背景上也看得清 */
+.banner-text {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .45), 0 8px 24px rgba(0, 0, 0, .35);
+}
+
+/* 2. 首页大标题稍微加粗一点 */
+.banner-text #subtitle {
+  font-weight: 600;
+  letter-spacing: .06em;
+}
+
+/* 3. 文章卡片悬停时轻微上浮，交互更有质感 */
+.index-card {
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.index-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+/* 4. 关于页头像加一层柔和描边，圆形边缘更干净 */
+#board img.avatar {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .18);
+}
